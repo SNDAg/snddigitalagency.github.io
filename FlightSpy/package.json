@@ -1,0 +1,1 @@
+{"name":"flightspy","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js","dev":"node dev.mjs","deploy":"npx wrangler deploy"},"engines":{"node":">=22"}}
